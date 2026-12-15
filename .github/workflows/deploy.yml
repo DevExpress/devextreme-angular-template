@@ -3,9 +3,14 @@ name: Deploy
 on:
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      packages: read
     timeout-minutes: 20
 
     steps:
