@@ -1,4 +1,5 @@
 overrides:
+  "parse5@>=7.0.0 <8.1.1": ^8.1.1
 
 allowBuilds:
   '@parcel/watcher': true
